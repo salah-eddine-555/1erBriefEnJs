@@ -1,0 +1,12 @@
+
+
+=============================
+pour la declaration de tableaux qui stoke les reponces user 
+let = new Array(data.length).fill(null)
+   => donc ici je fair une instance de tablux depuis Array()
+   => fill() fonction pour initiliaser chque element du tableaux une valeur
+   ici fill(null) au debut chaque eleemt dans le tableaux est null 
+   
+   => ce pour connait les question a deja une reponce
+    donc les elementsitems[indice] a valueur null donc est pas encore une reponce 
+    

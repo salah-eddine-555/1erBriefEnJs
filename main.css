@@ -1,0 +1,104 @@
+
+body{
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+    height: 100vh;
+    /* background: radial-gradient(circle, rgb(58, 141, 235) 0%, #6C5CE7 20%, rgba(108,92,231,0.85) 95%, #00BFA6 100%); */
+    
+}
+
+section{
+    position: absolute;
+    color: white;
+    margin: 170px;
+    width: 70vw;
+    border-radius: 20px;
+    justify-self: center;
+    height: auto;
+    background-color: rgba(217, 217, 217, 1);
+    box-shadow: 4px 5px  5px  3px rgb(63, 48, 83) ;
+    border-radius: 40px;
+    
+    
+}
+
+
+
+section h1{
+    text-align: center;
+    font-weight: bolder;
+    color: #0272B8;
+}
+
+section .about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 5px;
+    
+}
+
+section .about p{
+    width: 80%;
+    line-height: 20px;
+    font-size: 1rem;
+    color: black;
+}
+
+section #btnstart{
+    width: 100%;
+    border-radius: 0px 0px 30px 30px;
+    height: 50px;
+    background-color: #70AED4;
+    border: none;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+
+#quiz{
+    display: none;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 100px;
+}
+
+#quiz .card-reponces{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    align-self: center;
+    margin-top: 70px;
+    justify-content: space-between;
+}
+
+.card-reponces div{
+    width: 250px;
+    height: 150px;
+    background-color: #70AED4;
+    color: white;
+    border-radius: 17px;
+    font-size:15px;
+    padding: 40px;
+}
+
+div.navigate{
+    margin-top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    
+
+}
+
+div.navigate button{
+    width: 300px;
+
+}
+
+
