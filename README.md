@@ -2,72 +2,37 @@
 explication de fill()
 let reponsesUtilisateur = new Array(data.length).fill(null);
 
+pour la declaration de tableaux qui stoke les reponces utilisateur 
+let ReponcesUser = new Array(data.length).fill(null)
+
+   => donc ici je fair une instance de tablux depuis Array()
+   => fill() est une methode pour initiliaser chaque element du tableaux une valeur
+   ici fill(null) au debut chaque  element du tableaux est prend la valeur null  
+
+
+    donc  si la value == null => donc la question pas encore reponde 
+
+
+==============================================================================>
+
+aussi on intilisalise une indice par 0 
+
+indiceInitial = 0 :=>  pour comoncer pour le premier indice de tableaux data 
+                      qui sotke les question aves ses propositions de reponces est aussi le coorect index de vraie questions 
+
+
+                      de plus que on va utiliser pour les deux bottons suivante est precedante 
+
+                      on va crer une eventListener pour les deux bottons
+                      =>suivi ==>  indiceInitial++ => l'incrementaion de l'indice pour suivi l'indice suivante de la table data[]
+
+                      ParCentre => indiceInitial-- => Pour le retour a la question precedante avec ses propositions de questions
 
 
 
-optionsElements.forEach((optionElement, i) => {
-  optionElement.addEventListener("click", function() {
-    // Enregistrer la réponse choisie pour cette question
-    reponsesUtilisateur[indiceInitial] = i;
-
-    // Réinitialiser les couleurs de toutes les options
-    optionsElements.forEach(opt => opt.style.backgroundColor = "");
-
-    // Mettre en vert la réponse sélectionnée
-    optionElement.style.backgroundColor = "lightgreen";
-  });
-});
 
 
 
-// dans la fonction affiche indice pour les electionnement du projet 
-
-// Vérifier si l’utilisateur avait déjà sélectionné une réponse
-optionsElements.forEach((opt, i) => {
-  if (reponsesUtilisateur[indice] === i) {
-    opt.style.backgroundColor = "lightgreen";
-  } else {
-    opt.style.backgroundColor = "";
-  }
-});
-
-/////////////////////////////////////////////////////////////////////////////////////////////////
 
 
-let reponsesUtilisateur = new Array(data.length).fill(null);
-
-optionsElements.forEach((optionElement, i) => {
-  optionElement.addEventListener("click", function() {
-    // Enregistrer la réponse choisie
-    reponsesUtilisateur[indiceInitial] = i;
-
-    // Réinitialiser les couleurs
-    optionsElements.forEach(opt => opt.style.backgroundColor = "");
-
-    // Mettre en vert la réponse choisie
-    optionElement.style.backgroundColor = "lightgreen";
-  });
-});
-
-function afficheContent(indice) {
-  numberQuestion.textContent = indice + 1;
-  Questions.textContent = data[indice].q;
-
-  data[indice].options.forEach((option, i) => {
-    optionsElements[i].textContent = option;
-  });
-
-  // Gérer les boutons
-  precBtn.style.display = indice === 0 ? "none" : "block";
-  suivBtn.textContent = indice === data.length - 1 ? "Terminer" : "Suivant";
-
-  // Réafficher la couleur de la réponse sélectionnée (si déjà choisie)
-  optionsElements.forEach((opt, i) => {
-    if (reponsesUtilisateur[indice] === i) {
-      opt.style.backgroundColor = "lightgreen";
-    } else {
-      opt.style.backgroundColor = "";
-    }
-  });
-}
 
